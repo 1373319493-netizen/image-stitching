@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+tmp/
+.env
+.env.*
+prepare_submission.py
+dist/
+
